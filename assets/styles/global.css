@@ -30,6 +30,9 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+}
+
+body {
   background-color: var(--gray-500);
   color: var(--gray-100);
 }

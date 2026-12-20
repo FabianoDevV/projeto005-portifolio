@@ -1,0 +1,120 @@
+.intro {
+  width: 100vw;
+  height: 100vh;
+  background: url(../image/Background_Intro.png) center/cover no-repeat;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.infor {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 100%;
+  justify-content: center;
+  row-gap: 80px;
+}
+
+.about {
+  max-width: 680px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  row-gap: 56px;
+}
+
+/* photo user & avatar */
+
+.avatar {
+  width: 96px;
+  height: 96px;
+  position: relative;
+}
+
+.user {
+  width: 96px;
+  height: 96px;
+  border-radius: 100%;
+  border: 2px solid var(--red);
+  padding: 5px;
+}
+
+.icon-code {
+  position: absolute;
+  bottom: 0;
+  left: 70px;
+}
+
+/* texto about */
+
+.apresent-about {
+  font: var(--sub-title);
+  color: var(--gray-200);
+}
+
+.destac-apresent {
+  color: var(--red);
+}
+
+.title-about {
+  font: var(--title-lg);
+  margin: 8px 0 20px 0;
+  color: var(--gray-100);
+}
+
+.descript-about {
+  font: var(--text-sm);
+  color: var(--gray-300);
+}
+
+/* tags skills */
+
+.tags-skills {
+  display: flex;
+  align-items: center;
+  column-gap: 16px;
+}
+
+.tag {
+  display: flex;
+  align-items: center;
+  background-color: var(--gray-400);
+  padding: 16px;
+  gap: 8px;
+  border-radius: 999px;
+  font: var(--text-md);
+}
+
+.tag:nth-of-type(1) svg path {
+  fill: var(--gray-200);
+}
+
+.tag:nth-of-type(2) svg path {
+  fill: var(--red);
+}
+
+.tag:nth-of-type(3) svg path {
+  fill: var(--blue);
+}
+
+.tag:nth-of-type(4) svg path {
+  fill: var(--yellow);
+}
+
+.tag:nth-of-type(5) svg path {
+  fill: var(--blue);
+}
+
+.tag:nth-of-type(6) svg path {
+  fill: var(--green);
+}
+
+/* scroll-down */
+
+.scroll-down {
+  position: absolute;
+  top: 90%;
+  cursor: pointer;
+}
