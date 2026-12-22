@@ -1,0 +1,61 @@
+.view-project {
+  padding: 72px 120px 144px 120px;
+  display: flex;
+  flex-direction: column;
+  row-gap: 56px;
+}
+
+.card-projects {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 24px;
+
+  max-width: 1040px;
+  max-height: 584px;
+
+  margin: auto;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 20px;
+
+  transition: all 0.5s ease;
+
+  max-width: 330px;
+  max-height: 280px;
+
+  background-color: var(--gray-400);
+  padding: 12px;
+  border-radius: 12px;
+}
+
+.card:hover {
+  border: 1px solid var(--gray-300);
+}
+
+.image-card {
+  border-radius: 8px;
+  max-width: 306px;
+}
+
+.text-card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 4px;
+}
+
+.title-card {
+  font: var(--title-sm);
+  color: var(--gray-100);
+}
+
+.descript-card {
+  font: var(--text-sm);
+  color: var(--gray-200);
+}

@@ -1,5 +1,5 @@
 .intro {
-  width: 100vw;
+  /* width: 100vw; */
   height: 100vh;
   background: url(../image/Background_Intro.png) center/cover no-repeat;
   display: flex;
