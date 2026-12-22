@@ -36,3 +36,23 @@ body {
   background-color: var(--gray-500);
   color: var(--gray-100);
 }
+
+.title-sections {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  row-gap: 8px;
+}
+
+.title-sections p {
+  font: var(--sub-title);
+
+  color: var(--red);
+}
+
+.title-sections h2 {
+  font: var(--title-md);
+
+  color: var(--gray-100);
+}
