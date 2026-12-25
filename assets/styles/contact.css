@@ -60,3 +60,8 @@ footer {
   align-items: center;
   column-gap: 12px;
 }
+
+.social-media p {
+  font: var(--text-md);
+  color: var(--gray-200);
+}
