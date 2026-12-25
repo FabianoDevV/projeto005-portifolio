@@ -1,0 +1,62 @@
+footer {
+  background: url(../image/Background_Contacts.png) center/cover no-repeat;
+  padding: 128px 120px 200px 120px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  row-gap: 48px;
+}
+
+.title-contact {
+  display: flex;
+  flex-direction: column;
+  row-gap: 8px;
+  text-align: center;
+}
+
+.emphasis-contact {
+  font: var(--sub-title);
+  color: var(--purple);
+}
+
+.title-contact h2 {
+  font: var(--title-md);
+  color: var(--gray-100);
+}
+
+.title-contact p {
+  font: var(--text-md);
+  color: var(--gray-200);
+}
+
+.contact-networks {
+  display: flex;
+  flex-direction: column;
+  row-gap: 16px;
+}
+
+.card-contact {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 20px;
+  border-radius: 8px;
+  width: 400px;
+
+  background-color: var(--gray-400);
+  transition: box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.card-contact:hover {
+  box-shadow: 0 0 0 1px var(--blue);
+}
+
+.social-media {
+  display: flex;
+  align-items: center;
+  column-gap: 12px;
+}
